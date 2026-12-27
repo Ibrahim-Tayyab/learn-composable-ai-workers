@@ -383,7 +383,7 @@ What should the startup change first? *Choose one.*
 
 **14. A.** West's work is like that of the others, so its result says something about them. And a lead who notes every mistake helps to find them. (B) has the most to gain, but no time to learn something new or to report mistakes this month. (C) has the usual work, but a new lead has to learn the team first. (D) would use it gladly, which is worth a lot. But its result with new houses says little about the other teams. *PCSF-P Domain 7, Handing a Worker Over and Adopting It (7.5 From Discovery to Adopted Outcome). Read:* [The work, in order](#the-work-in-order)
 
-**15. B.** In week 1, nearly all alerts were read, so they arrive well. But two of three weren't worth it, and week by week the lead stops looking. (A) is right when good alerts don't get seen. In week 1, this channel worked for 39 of 40. (C) could matter if alerts came at a bad time. But the hours were the same in week 1. (D) can make an alert clearer, but a clear alert about nothing is still about nothing. *PCSF-P Domain 7, Handing a Worker Over and Adopting It (7.5 From Discovery to Adopted Outcome). Read:* [Key concepts](#key-concepts)
+**15. B.** In week 1, nearly all alerts were read, so they arrive well. But two of three weren't worth it, and week by week the lead stops looking. (A) is right when good alerts don't get seen. In week 1, this channel worked for 39 of 40. (C) could matter if alerts came at a bad time. But nothing in the report says so, and in week 1 nearly all of them were read. (D) can make an alert clearer, but a clear alert about nothing is still about nothing. *PCSF-P Domain 7, Handing a Worker Over and Adopting It (7.5 From Discovery to Adopted Outcome). Read:* [Key concepts](#key-concepts)
 
 </details>
 

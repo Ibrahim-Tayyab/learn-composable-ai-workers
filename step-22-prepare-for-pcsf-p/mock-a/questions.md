@@ -667,7 +667,7 @@ Which change should it make? *Choose one.*
 - **A.** As one duty, which is paused from September to March
 - **B.** As one duty, which does both of the jobs in each run
 - **C.** As two workers, each with one duty and a budget of its own
-- **D.** As two duties, and the one for sprays is paused in winter
+- **D.** As two duties, and the one for sprays rests until March
 
 #### Case 8: Roadworks and red tape
 

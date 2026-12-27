@@ -26,7 +26,7 @@ The learner has no copy of the book on their computer. *The AI Agent Factory* is
 1. Find the questions from the learner's own words. They may just say "practice questions for step 8", "class 5 questions" or "Mock A": run `which` with those words ("step 8", "class 5", "mock a"). If they ask for a mock, see "Running a mock". A class gives its steps in order: do each step's questions in turn, with a score at the end of each step. If they give no number, ask "Which step or class?". Step 00 and step 22 have no practice questions; class 1's questions are step 01's. Step 8 has 47 and step 9 24: offer to split a long set over two sittings, carrying on from a number. Some questions show a log or a small table, and a few of the book's questions ask for two answers: show them exactly as printed.
 2. Make the step's README reachable by the script: run it in the learner's folder if you can run commands there; otherwise use the README they attached, or copy it into your sandbox byte for byte (never retype it), keeping its folder name.
 3. The first time in a chat, run `selftest` (if it fails, stop and tell the learner not to trust the code half) and, before `book`, run `reach`.
-4. **Files you write** (`work/sittings.md`, a new set, a score): if you can't write in the learner's folder (in the chat tab the script runs in your sandbox), give each file to the learner as a download when it changes at the end of a sitting or set, with the path to save it at, so it reaches their folder and their commit. Don't run Mock A or Mock B in the chat tab, because a sandbox can't save the answers in the learner's fork: send the learner to the mock's own page, to paper, or to a session in their fork.
+4. **Files you write** (a new set, a generated mock's `my-answers.md`, a score): if you can't write in the learner's folder (in the chat tab the script runs in your sandbox), give each file to the learner as a download when it changes at the end of a sitting or set, with the path to save it at, so it reaches their folder and their commit. Don't run Mock A or Mock B in the chat tab, because a sandbox can't save the answers in the learner's fork: send the learner to the mock's own page, to paper, or to a session in their fork.
 5. Run `count` and tell the learner how many questions there are and which ask for two answers. Ask whether to do all of them or start from a number (to carry on from last time).
 
 ## Each question
@@ -41,7 +41,7 @@ The learner has no copy of the book on their computer. *The AI Agent Factory* is
    - **Re-read:** the section the explanation names, as a link (in the step's README, or a book lesson).
 5. Invite their questions (next section), then ask "Ready for the next one?" and keep a running tally (right, partly right, not right).
 
-If the learner gets two questions in a row wrong in the same exam domain, suggest a short pause to read that domain's lesson before going on.
+If the learner gets two questions in a row wrong in the same exam domain, suggest a short pause to re-read the sections those two answers name before going on.
 
 ## After the answer: their questions
 
@@ -58,7 +58,7 @@ When they have no more questions, ask "Ready for the next one?".
 ## At the end
 
 1. Run `score SOURCE --answers "<every answer they gave, e.g. 1 A, 2 C, 3 B D>"` and post its tables.
-2. Sum up in three or four lines: their strongest and weakest domains, and the two or three lessons to re-read first.
+2. Sum up in three or four lines: their strongest and weakest domains, and the two or three sections or lessons to re-read first.
 3. Give them the two lines `score` prints for the step's `NOTES.md` (`Practice: 11 of 14 (1 D, 2 C, …)` and `Missed: 4 (Domain 4, 4.2, re-read Key concepts), …`), the layout of the bootcamp's notes template (`docs/notes-template.md`), so they can see before the mocks which objectives they miss most. If you can write in their folder (a Claude Code or Codex session in their fork), offer to add them; in the chat tab, give the lines to paste. If they also want the score, save it (or give it as a download) as `work/practice-score.md` in the step's folder. Neither is graded.
 
 ## Running a mock
@@ -102,7 +102,7 @@ When the learner wants **more practice questions** for a step than it and the bo
 | `count SOURCE` | How many questions, and which ask for two answers |
 | `show SOURCE N` | Question N, exactly as written, without its answer, with its shared case above it if it has one |
 | `check SOURCE N --given "B"` | Whether that answer is right, the right letters, and the key's explanation word for word |
-| `score SOURCE --answers "1 A, 2 C, 3 B D"` | The score, a table by exam domain, the lessons to re-read, and (for a step) the `Practice:` and `Missed:` lines for `NOTES.md` |
+| `score SOURCE --answers "1 A, 2 C, 3 B D"` | The score, a table by exam domain, the sections or lessons to re-read, and (for a step) the `Practice:` and `Missed:` lines for `NOTES.md` |
 | `which WORDS` | Turns the learner's words ("class 5", "step 8", "Mock A", "Mock B", "Mock C") into the folder or folders to use |
 | `selftest` | Builds a tiny bootcamp in a temporary folder and tests every command on it (50 tests, no network) |
 | `reach` | Checks this computer's code can reach the book's website, and says how to allow it if not |

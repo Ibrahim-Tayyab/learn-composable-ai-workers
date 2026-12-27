@@ -657,7 +657,7 @@ The first mail has opened a task for a form. What should intake do with the mail
 - **C.** Record it, and open a task for a second form
 - **D.** Record it as a repeat, and open no new task
 
-**58.** Both action types of the papers worker have reached `execute`. A new model makes far fewer mistakes in the letters, and it has passed the gate. Next week, 300 letters to the customs office are due, 60 on each day. After that, there are about 15 a day. When should the papers worker get the new model? *Choose one.*
+**58.** Both action types of the papers worker have reached `execute`. A new model makes far fewer mistakes in the letters, and it has passed the gate. Next week, 300 letters to the customs office are due, 60 on each day, and one table each night as always. After that, there are about 15 a day. When should the papers worker get the new model? *Choose one.*
 
 - **A.** After next week, for the tables and the letters
 - **B.** Now for one day as a trial, then the old model for next week

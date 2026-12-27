@@ -124,7 +124,7 @@ The memory contract, `src/memory/`, the release script, the manifest naming a re
 
 > Filo Basso in Prato sells a worker that plans the work of dye houses. In one of them, Livia is the head dyer. Employees propose notes for the worker's memory, and Livia approves or refuses them. Approved notes come out together as a numbered set. Each version of the worker names one set in its manifest.
 >
-> Two versions are at work until the end of the month. The day worker reads set 15, which came out this Monday with nine new notes. Notes 203 to 206 are about new kinds of wool. Notes 207 to 211 were made this month, from weights of the scale in hall 2. The night worker is an older version, and reads set 14.
+> Two versions are at work until the end of the month. The day worker reads set 15, which came out on Monday of last week with nine new notes. Notes 203 to 206 are about new kinds of wool. Notes 207 to 211 were made this month, from weights of the scale in hall 2. The night worker is an older version, and reads set 14.
 >
 > **Constraints**
 >

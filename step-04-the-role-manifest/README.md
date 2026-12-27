@@ -201,7 +201,7 @@ Which jobs may run now? *Choose one.*
 - **C.** None of them
 - **D.** Jobs 1 and 3
 
-**7.** It is two o'clock on Friday morning. Another winery, Alto Sereno, has 1,000 corks. It needs 6,000 on Sunday at six, and 4,000 more on Sunday at noon. Its cellar manager comes in today at eight. What should the duty do? *Choose one.*
+**7.** It is two o'clock on Friday morning. Another winery, Alto Sereno, has 1,000 corks. It needs 6,000 on Sunday at six in the morning, and 4,000 more on Sunday at noon. Its cellar manager comes in today at eight. What should the duty do? *Choose one.*
 
 - **A.** Order 5,000 now, and 4,000 the next night
 - **B.** Order all 9,000 now, as two separate orders
@@ -328,7 +328,7 @@ What should the startup do? *Choose one.*
 
 **5. D.** The duty doesn't act for Lucia. It has its own identity, and the winery's contract lets it order corks (constraint 2). (A) is right for work that runs on Lucia's rights. This duty never used them. (B) puts a person's name on an order that this person never saw. (C) is right for an order that Lucia asked for in person. The duty needs no person's role. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.3 Carrying the Tenant and Trusted Context). Read:* [Key concepts](#key-concepts)
 
-**6. B.** The duty's right is in the contract, which can be read (constraint 2). Jobs 2 and 3 need a check of a person, and nobody can make it now (constraint 1). (A) trusts what was true before midnight. The check belongs right before the order. (C) is right when no right can be checked. The one for job 1 can. (D) treats a list as harmless. Paola may have left the winery at midnight, and a list needs membership too. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.3 Carrying the Tenant and Trusted Context). Read:* [The rails](#the-rails)
+**6. B.** The duty's right is in the contract, which can be read (constraint 2). Jobs 2 and 3 need a check of a person, and nobody can make it now (constraint 1). (A) trusts what was true before midnight. The check belongs right before the order. (C) is right when no right can be checked. The one for job 1 can. (D) treats a list as harmless. Paola may have left the winery at midnight, and a list needs membership too. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.3 Carrying the Tenant and Trusted Context). Read:* [PCSF-P Exam Guide: Panaversity Certified Startup Founders Professional: Domain 1. Bricks, Contracts and the Runtime Seam (14%, 10 questions)](../docs/pcsf-p-exam-guide.md#domain-1-bricks-contracts-and-the-runtime-seam-14-10-questions)
 
 **7. D.** The duty may order 5,000 (constraint 2), and these must leave now to be there on Sunday at six. If the manager orders the other 4,000 at eight, they come on Sunday at eight. (A) is right when there is a day more. Corks that leave on Saturday at two come on Monday at two, after they are needed. (B) sends more than 5,000 in one night, only in two parts. (C) is right when nothing is urgent. An order at eight this morning comes too late for Sunday at six. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.2 Writing the Job as Data). Read:* [The brick: Role Contract, manifest and trusted context](#the-brick-role-contract-manifest-and-trusted-context)
 
@@ -346,7 +346,7 @@ What should the startup do? *Choose one.*
 
 **14. C.** The sign-in already says which company it is, so the field adds nothing except these mistakes. It is the startup's own tool, so the field can go. (A) would one day accept a different school with a similar name. (B) replaces the model's text with another text. Neither of them proves anything. (D) is right when the tool belongs to somebody else and must have the field. Here it leaves a field that nobody needs. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.3 Carrying the Tenant and Trusted Context). Read:* [The rails](#the-rails)
 
-**15. B.** The order is the only step that acts, so the role is checked again right before it. Two checks take 0.8 seconds, and the answer comes after about 13. (A) would let a trader who left at noon order until the next day. (C) is right when every step acts. Here 61 checks take 24 seconds, more than the trader waits. (D) is fast, but the order would rest on a check that is some time old. A second one costs 0.4 seconds. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.3 Carrying the Tenant and Trusted Context). Read:* [The rails](#the-rails)
+**15. B.** The order is the only step that acts, so the role is checked again right before it. Two checks take 0.8 seconds, and the answer comes after about 13. (A) would let a trader who left at noon order until the next day. (C) is right when every step acts. Here 61 checks take 24 seconds, more than the trader waits. (D) is fast, but the order would rest on a check that is some time old. A second one costs 0.4 seconds. *PCSF-P Domain 1, Bricks, Contracts and the Runtime Seam (1.3 Carrying the Tenant and Trusted Context). Read:* [PCSF-P Exam Guide: Panaversity Certified Startup Founders Professional: Domain 1. Bricks, Contracts and the Runtime Seam (14%, 10 questions)](../docs/pcsf-p-exam-guide.md#domain-1-bricks-contracts-and-the-runtime-seam-14-10-questions)
 
 </details>
 

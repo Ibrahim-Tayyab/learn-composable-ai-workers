@@ -583,7 +583,7 @@ Who should get an SMS now? *Choose one.*
 - **A.** It gets a much lower daily cap until June
 - **B.** It is paused until the shop opens again
 - **C.** It is cancelled, and signed once more in June
-- **D.** It stays on for the winter, just as it is now
+- **D.** It stays on until June, just as it is now
 
 **27.** A paint shop in Geelong has a stock duty with a cap of 40 runs a day. On nine days last month, it reached the cap before noon and stopped. The month's runs:
 
@@ -850,7 +850,7 @@ What should the worker send? *Choose one.*
 
 **24. C.** The bill can't wait (constraint 3), and without the page the worker can't get a real approval. Siew Ling needs no worker to pay a bill of their own firm. (A) is right when there is time. Tomorrow the quarry has already stopped its deliveries (constraint 3). (B) takes a message for an approval. A mail proves neither who wrote it nor what exactly was approved. (D) lets the founder approve in Siew Ling's name. The founder heard a voice, and has no signed evidence. *PCSF-P Domain 4, The Ambient Bricks: Waking, Acting as Itself, Interrupting and Choosing a Model (4.5 Reaching People and Proving Their Approvals). Read:* [The rails](#the-rails)
 
-**25. B.** The duty asks only how much is in the tank now, and the newest reading says that. The other 119 show levels that are past. (A) is right when each event is work of its own, such as a customer's order. Old levels would only cost 119 runs. (C) spends money on old levels, and the order needs only the last one. (D) forgets that the tank may be low already. A pause stops the runs, but the events still count. *PCSF-P Domain 4, The Ambient Bricks: Waking, Acting as Itself, Interrupting and Choosing a Model (4.1 Standing Duties as Data). Read:* [Acceptance: tests and evals](#acceptance-tests-and-evals)
+**25. B.** The duty asks only how much is in the tank now, and the newest reading says that. The other 119 show levels that are past. (A) is right when each event is work of its own, such as a customer's order. Old levels would only cost 119 runs. (C) spends money on old levels, and the order needs only the last one. (D) forgets that the tank may be low already. A pause stops the runs, but the events still count. *PCSF-P Domain 4, The Ambient Bricks: Waking, Acting as Itself, Interrupting and Choosing a Model (4.1 Standing Duties as Data). Read:* [Key concepts](#key-concepts)
 
 **26. D.** The duty's work goes on until Christmas. After that nothing starts it, so it costs nothing while it waits. (A) needs a new version from the owner, and it protects against nothing. A few parcels a day are no risk. (B) is usual for a business that closes. Here 30 pairs of skis would come back, and nobody would handle them. (C) fits a duty whose rules change with each season. Nothing says that these change. *PCSF-P Domain 4, The Ambient Bricks: Waking, Acting as Itself, Interrupting and Choosing a Model (4.1 Standing Duties as Data). Read:* [Key concepts](#key-concepts)
 

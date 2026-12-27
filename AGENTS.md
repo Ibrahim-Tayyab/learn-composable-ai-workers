@@ -240,7 +240,7 @@ Style: plain, friendly English in full sentences; explain jargon the first time;
 
 **Named milestone.** Passing steps 1 to 21 with the three defences earns the Board-named milestone **AI Worker Factory Architect**, the third after Part II's **Ambient Worker Builder** and **AI-Native Startup Founder**. Never call it a certificate or an exam. Keep the README paragraph and `SUBMITTING.md` in step with Part II's README table.
 
-When a step is added, renamed or reordered, update together: the step folder, the README roadmap and brick table, the neighbours' footer links, the step list in this file, `docs/worker-bricks.md` (its "Built in step" column), `docs/desired-outcomes.md`, `docs/ai-learning-framework.md` and `SUBMITTING.md` (milestones and defences), the PCSF-P guide's objective-to-step table, and the Student Guide and Instructor Guide.
+When a step is added, renamed or reordered, update together: the step folder, its page in `practice/` and the list in `practice/index.html`, the README roadmap and brick table, the neighbours' footer links, the step list in this file, `docs/worker-bricks.md` (its "Built in step" column), `docs/desired-outcomes.md`, `docs/ai-learning-framework.md` and `SUBMITTING.md` (milestones and defences), the PCSF-P guide's objective-to-step table, and the Student Guide and Instructor Guide.
 
 When a protocol, SDK or standard a step names changes version or maturity, update its row in `docs/standards-and-versions.md` (and the "Checked on" date) in the same change as the step. Never call an experimental protocol (A2H, AP2) a standard, and keep every protocol behind an adapter and a contract the worker owns. When OWASP or NIST publish a new version, update the crosswalks and the matching items in steps 11 and 20.
 

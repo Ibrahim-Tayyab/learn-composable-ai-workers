@@ -38,7 +38,7 @@ You are ready to book PCSF-P when both of these hold, in order:
 1. **Mock A at 75 percent or better** (53 of 70), sat under exam conditions after your revision.
 2. **Mock B at 80 percent or better** (56 of 70), with **no domain below 70 percent**, sat at least two days after Mock A and after you have revised every Mock A miss.
 
-The exam's pass mark is 72 percent (51 of 70). The gate sits above it on purpose: a mock you have revised for is easier than an exam you haven't seen. Both mocks are Version 2 (27 December 2026), so don't compare a score with one from the first version. You sit each mock only once. For more practice after them, ask the practice-questions skill for a new mock; its score doesn't count toward the gate.
+The exam's pass mark is 72 percent (51 of 70). The gate sits above it on purpose: a mock you have revised for is easier than an exam you haven't seen. Both mocks are Version 2 (27 December 2026), so don't compare a score with one from the first version. You sit each mock only once, but if you sat the first version, you may sit Version 2 once too. For more practice after them, ask the practice-questions skill for a new mock; its score doesn't count toward the gate.
 
 ## What you will learn
 
