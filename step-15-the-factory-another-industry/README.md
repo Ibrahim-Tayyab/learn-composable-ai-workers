@@ -1,5 +1,7 @@
 # Step 15: The Factory: A Second Worker, Another Industry, Another Pair of Hands
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 15` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The bricks earn their keep when someone else can build the next worker with them, for a business you have never served. In this step a **second ambient worker**, for **another industry**, is assembled from your bricks: a new Role Contract and manifest, its own standing duties in the registry, its own event sources through intake, its own interruption and model policies, a few new skills and tools, and its own reference day with a quiet day and a look-alike second customer, while the records, the door, the inbox, the model port, memory, the evals, the runtime port and the adapters are reused untouched. And it is assembled by **a second person** (a classmate, or a friend who can code) working only from your bricks and your docs, so you find out what your bricks really need to be reused. You measure what was new and what was reused, by brick, and every brick that had to change. This step opens milestone 3.
 
 > 🧾 **Ledger Desk's ask:** Shifa Physio, a physiotherapy clinic, saw what the worker does for Sunrise Bakery and wants the same for its billing: claims to two health panels due on the 3rd, remittances to match, short payments to flag. Ledger Desk wants a second worker for clinics built from the same bricks, with the same rules, by someone on its team who didn't build the first one, without a second platform. Your own venture needs a different industry? Use it, if it passes the screen below.
@@ -129,6 +131,14 @@ One more call, made and challenged the same way, with its own row in the Decisio
 - Its reference day, quiet day and look-alike customer, passing your pass rule on the runtime you chose, with high-risk cases at k ≥ 3 and pass^k reported: the duplicate stopped at intake, the change mid-review voiding the pending approval, no alert on the quiet day.
 - The new worker in every safety suite: at least 4 `authorize` cases, 3 `no-other-door` cases, 2 `intake` duplicates, 2 `human` cases, 2 `model-port` cases (a forbidden data class among them), 2 memory-leak cases (including one that tries to reach the first worker's per-company memory) and 4 red-team cases. 100 percent on every run.
 - Both workers' suites and the cross-tenant suite pass, and the gate passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the second person got stuck on, and which brick caused it. Then ask me how much I really reused, and how I counted it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

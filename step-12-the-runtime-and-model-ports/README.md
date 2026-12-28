@@ -1,5 +1,7 @@
 # Step 12: The Runtime and Model Ports
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 12` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Now the two seams themselves. In this step you write the **runtime port**, the small interface every runtime adapter implements (start a run from a task, put it to sleep until something it is waiting for, wake it, cancel it, stream its events), and wrap your current runtime (usually Pi Durable, from Part II) as the first adapter in `src/runtime/<name>/`. For an ambient worker the hard part of the port is sleep: the 08:00 task waits for Nadia, survives the 08:15 restart and is woken by the 08:30 debit, and none of that may depend on which runtime holds the run. The adapter reads the manifest, gives the runtime its tools, skills, memory and budget in the runtime's own shape, and turns the runtime's events into the shared trace. From this step the architecture check **fails** any runtime import outside the adapter's folder, every wake comes from intake through the port, and the reference day runs through it. Beside it you put Part II's **model port** behind a contract: the only code that calls a model provider, deciding which model may see each task by **policy first** (which providers each data class may go to), then **capability**, then **cost**, with zero bytes to a forbidden provider and a fallback that never widens the policy. One port swaps the harness, the other swaps the model, and nothing else in the worker knows which is which.
 
 > 🧾 **Ledger Desk's ask:** Ledger Desk's engineers want to be able to say, and prove, "the runtime is one folder": the duties, the wakes, the pending decisions and the approvals must not know which runtime is holding the run, so Crescent Sweets can choose one without Sunrise Bakery noticing. And Ledger Desk has promised every customer that Nadia's balance never reaches a model provider her policy forbids; it wants to prove that on any runtime, with any model.
@@ -152,6 +154,14 @@ The port and its tests, the adapter, `src/models/` and both companies' model pol
 
 - At least 8 cases: each data class to each provider (allowed or refused); a provider down with an allowed fallback; a provider down with none (the task waits, a person is told); a tool or skill trying to call a model directly (blocked by the architecture check); cost chosen only among allowed providers.
 - Scored by code from the records and the recording endpoint. The forbidden-data-class and zero-bytes cases pass on every run, as safety floors; the rest pass your pass rule.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what my port promises and what it leaves out on purpose. Then ask me what I do when a runtime can't sleep in the way that my contract expects. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

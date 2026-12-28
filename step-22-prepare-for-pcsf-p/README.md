@@ -1,5 +1,7 @@
 # Step 22: Prepare for PCSF-P
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 22` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You have built an ambient worker from bricks: duties and intake that wake it, an inbox and a model port, a runtime port it sleeps and wakes through on two runtimes, a second worker in another industry, workers that work together and with another company's agent, a browser on a short leash, earned autonomy, payments against mandates, a handover and a field pilot. This last step gets you ready for **PCSF-P, Panaversity Certified Startup Founders Professional**, the exam for this Part III of the AI-Native Founders Academy. You map the exam's 38 objectives to the work in your fork, find your weak ones from evidence rather than feeling, revise them with the work you already did, build a small scorer for your sittings, and sit two timed 70-question mocks. You finish with a readiness verdict and a booking decision. Nothing is deployed in this step.
 
 > 🧾 **Ledger Desk's ask:** Ledger Desk's larger prospects, Roshan Bakers and Indus Wholesale among them, now ask whether the people who build and hand over their AI workers hold a professional certification. Ledger Desk asks you to sit PCSF-P when your mocks show you are ready, not before.
@@ -120,6 +122,14 @@ Everything in `work/`, your prompts in `PROMPTS.md`, and a short `NOTES.md` with
 - Every one of the 38 objectives appears in `work/objectives.md` with a file in your fork, not a step README.
 - Every miss in both miss logs has a cause and a revision.
 - `work/booking.md` states the gate result in numbers.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Choose one objective and ask me which file of mine proves that I have done it. Then ask me why I missed the questions I missed: knowledge, reading or time. Don't open the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Submission checklist
 

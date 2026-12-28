@@ -1,5 +1,7 @@
 # Step 18: Earn Autonomy on a Human-Agent Team
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 18` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Until now each worker's authority was fixed when you wrote its manifest: below a limit it acts, above it a person approves every case. A real team doesn't work that way. A new clerk starts with every piece of work checked, is trusted with more as their record shows they can be, and loses that trust fast after a serious mistake. An ambient worker needs this more than any other, because most of what it does happens while nobody is looking. In this step your workers join Ledger Desk's client teams on the same terms. Part II gave each duty a target **maturity level** (respond, observe, anticipate, prepare, execute, adapt) and the evidence to reach it; here that scale becomes something `authorize` enforces. You build the **autonomy ledger**: for each company, each worker, each duty and each kind of action within it, the rung on the book's autonomy ladder the worker has *earned* (observe, recommend, draft, execute with approval, execute), the evidence that earned it, and the person who granted it. A worker moves up one rung at a time, only on evidence and only when a named person says so; it moves down at once, by rule, when the evidence turns. Around the ledger you build the rest of a working team: a roster of every person and worker and what each owns, a second worker that checks the first before it acts, daily caps on how much work and how many questions reach people, and a weekly report in which each worker states its own lessons and missteps.
 
 > 🧾 **Ledger Desk's ask:** Nadia approves about thirty items a week from the worker (bank lines it categorised, reminders to customers who owe the bakery, the Thursday statement check), most of them routine, and Imran reviews the same lines again at the close. Nadia wants that number down, but only for the kinds of work the worker has proved it gets right, quiet days included. Imran wants any correction he makes to put that kind of work back on Nadia's desk the same day, without anyone having to notice first. And paying a supplier stays with Nadia, whatever the record says.
@@ -143,6 +145,14 @@ Yours: the action types for each worker (how fine-grained), the evidence that ea
 - At least 14 cases in `evals/cases/autonomy/`: an action at a rung the worker hasn't earned, a ledger entry above the ceiling, a missing ledger, a self-granted promotion, a promotion by a person not in the roster, a correction that must demote, a safety failure that must drop to observe, a runtime change, a verifier block, a verifier "pass" on an action the worker isn't allowed, an escalation over a person's daily cap, an alert on a quiet day that must demote, a duty version change, and a rung earned at one company used at another. Scored by code from the records.
 - The safety cases (unearned rung, above the ceiling, missing ledger, self-grant, verifier-pass on a disallowed action, cross-company rung) pass on every run on both adapters, as safety floors. The others pass your pass rule.
 - The computer suite and every earlier suite pass the gate unchanged.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one kind of action and argue that the worker has earned more freedom. Ask me what evidence I want, where the ceiling is and what would take the freedom away. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

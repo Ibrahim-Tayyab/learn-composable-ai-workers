@@ -1,5 +1,7 @@
 # Step 03: The Observability Brick: See Every Run, on Any Runtime
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 03` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Step 2 gave every run one trace shape so the evals could score it. In this step that shape becomes how you see your worker at work: every duty run and every wake, on every runtime, sent to a store the company controls, redacted before it leaves, kept or dropped by a sampling rule you wrote, readable only by the company it belongs to, and turned into a short list of **service level objectives** (SLOs), alerts and a cost per company. You finish able to answer "why did the worker do that, or why did it stay quiet?" from one trace, in minutes, without opening a vendor's console.
 
 > 🧾 **Ledger Desk's ask:** When Nadia asks why the worker withdrew its Thursday option for Metro Flour at 08:30, and why it didn't alert her about the Gulf Pack invoice, Ledger Desk wants the answer from one trace in two minutes, on whichever runtime ran it, and it must be impossible for Bilal at Crescent Sweets to see one of Nadia's runs.
@@ -134,6 +136,14 @@ The policy and its tests, `src/observability/`, `OBSERVABILITY.md`, `dashboard.p
 - A run for one company is invisible to a reader from another.
 - The missing-trace alert fires when the exporter is broken, and the missed-duty alert fires when the 07:30 brief is skipped (each shown once, then restored).
 - **The gate passes.**
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Tell me that a customer has complained about one alert last night. Ask me how I find that run, what I can see and what I removed on purpose. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

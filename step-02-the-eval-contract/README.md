@@ -1,5 +1,7 @@
 # Step 02: The Eval Contract
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 02` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 A brick is interchangeable only when the same tests pass on every runtime, so the tests must not know which runtime ran. In this step you write one **golden-set case format** and one **trace shape**, move Part II's reference day, quiet days and frozen answer key into them, and build a runner that reads cases, starts runs through a single function you will later point at any adapter, and scores them from the trace and the records alone. You finish with a **baseline**: your worker's scores, cost and latency on its current runtime, which step 14 compares against.
 
 > 🧾 **Ledger Desk's ask:** Before Ledger Desk lets Crescent Sweets move to another runtime, it wants one report that compares the two on the same day at Sunrise Bakery, with the same checks, so the comparison can't be argued with.
@@ -135,6 +137,14 @@ The schemas and tests, `evals/` (cases, runner, gate, the baseline `report.md`),
 - Every case is marked capability or regression, every behaviour is tested both ways, and every trial starts from a clean state.
 - The gate fails CI on a broken assertion (shown once, then reverted) and passes on the baseline.
 - From now on, every step's acceptance includes: **the gate passes**.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me how my tests could pass on one runtime for the wrong reason. Then ask me why I judge the outcome and not only what the worker said. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 21: From Discovery to Adopted Outcome
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 21` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The field step. Everything so far started from a role someone had already written down. A real engagement starts earlier and ends later: with a vague line from a prospect ("exceptions eat the team's week, we think AI can help"), two people who see the work differently, systems you don't control, and clerks who may or may not use what you build. In this step you take the bricks into the field. You run **discovery** with two people, map the work as it really happens, write an **outcome contract** before any evidence exists, run a short pilot of your worker on the prospect's case, measure **adoption** separately from access, turn what goes wrong into eval cases, and give the person with the budget an **executive readout** that recommends expand, revise or stop. An ambient worker adds one measure most pilots forget: how often it interrupts people, and whether they still read what it sends after a month. This is most of a Forward Deployed Engineer's job, and the part no runtime can do for you.
 
 > 🧾 **Ledger Desk's ask:** Indus Wholesale, a distributor in Lahore and Karachi and far bigger than Sunrise Bakery, wrote one line to Ledger Desk: its finance operations are too slow and exceptions eat the team's week. Ledger Desk asks you, as its FDE, to find out what the work really is, agree what success means before the pilot, run its ambient worker on it for the agreed window, and tell the finance director, with evidence, whether to expand, revise or stop.
@@ -137,6 +139,14 @@ Everything in `field/`, `src/field/` (the contract schema), `scripts/outcome-rep
 - Every earlier suite on both adapters through the gate, unchanged, and every floor held.
 
 > 🧱 **What you haven't built yet.** This is the last building step. Claude Duet and OpenAI Dots do things your worker doesn't, from voice in Urdu to a person's own computer, and your worker does things neither documents, from waking on the event to a budget per task. [Bricks we haven't built](../docs/bricks-not-built.md) lists both, with where each missing brick would plug in. If the pilot showed your client needs one, build it the same way as the others, with a contract and an eval suite, after this step.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play a client who says "we want AI in our back office". Make me ask you the questions that turn this into a job worth doing. Then ask me what would tell us that people really use it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

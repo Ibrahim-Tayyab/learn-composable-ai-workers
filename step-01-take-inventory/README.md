@@ -1,5 +1,7 @@
 # Step 01: Take Inventory: Your Ambient Worker as Bricks
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 01` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Before you change anything, you find out what your worker is made of. In this step you copy Ledger Desk's ambient worker from Part II into this repo, map every file onto the bricks, and find every place the runtime leaks into the rest: a runtime package imported by a tool, a rule that lives only in a prompt, memory kept in the runtime's own store, a trace format only one vendor reads, a duty or a pending decision kept in the runtime's session, a model called outside the model port, a key or a browser session the runtime can reach. Then you draw the brick boundaries yourself in `ARCHITECTURE.md`, and add an architecture check that will fail any change that crosses them.
 
 > 🧾 **Ledger Desk's ask:** Crescent Sweets asked, "How much of your worker would you have to rewrite to run it on the runtime our IT team prefers, and would it still wake for payroll on the 5th?" Ledger Desk wants a straight answer, file by file, before it replies.
@@ -112,6 +114,14 @@ Yours: the folders for the other bricks, whether your MCP server, your worker an
 **Evals**
 
 - The reference day and the three quiet days, run with the runner you already have, score as they did at Part II's `step-19-done`. Write the scores in `NOTES.md`: step 2 turns them into the baseline every later step is measured against.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one brick from my inventory and ask me what goes in, what comes out and what leaks. Then ask me which boundary rule I am most likely to break when I'm in a hurry. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

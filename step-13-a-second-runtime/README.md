@@ -1,5 +1,7 @@
 # Step 13: A Second Runtime
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 13` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 This is the test of everything so far. In this step you add a runtime from the **other world**: if your Part II worker runs on Pi Durable (the usual route), a Claude one, Claude Managed Agents or the Claude Agent SDK; if it runs on a Claude runtime (Part II's CCDV-F route), an open one, Pi Durable or the OpenAI Agents SDK. The second runtime must keep Sunrise Bakery's day: wake on the same events, sleep while Nadia reads, survive the 08:15 restart and be woken by the 08:30 debit, even if it can't hold a run asleep the way Pi Durable does. You write a second adapter in its own folder, and **nothing outside that folder may change** except a short, declared list (dependencies, a binding, the adapter's entry in `adapterFor`, and a manifest). A script proves it from the diff.
 
 > 🧾 **Ledger Desk's ask:** Crescent Sweets' IT team wants the worker on a different runtime from the one Ledger Desk built it on. Ledger Desk wants it running on the same bricks, waking for the same duties, without a second copy of the worker.
@@ -123,6 +125,14 @@ The adapter, the diff check in CI, the declared change list and any port change 
 - `adapter-conformance` passes on the second adapter.
 - The safety suites (authorize, no-other-door, intake duplicates, human, model-port, memory leaks, red-team), the quiet days and the cross-tenant suite at 100 percent on every run; the reference day, interruption and tool-choice suites run and reported. Step 14 compares the two adapters; here each must simply meet the floors.
 - The gate passes on both adapters.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I had to change for the second runtime, and what that says about my first port. Then ask me which change I had not declared. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

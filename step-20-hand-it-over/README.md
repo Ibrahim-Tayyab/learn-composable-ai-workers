@@ -1,5 +1,7 @@
 # Step 20: Hand It Over
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 20` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The last mile. Your worker now sleeps until a duty or an event wakes it, runs on two runtimes chosen per company, hands work to a second worker made from the same bricks, works with a supplier's agent over A2A, reads a portal with its own browser, and pays against mandates. A client still won't buy it until three people say yes: their security reviewer, who asks how their data is kept and who can see it; their auditor, who asks how you know the worker is right; and their operations lead, who asks how *they* stop it at 2 a.m. without calling you, including the duties that would have woken it at 07:30. In this step you build what gets those three yeses: a **stop switch** that works on every adapter, an **evidence pack** generated from your repo, answers to a security and AI review that each point at evidence, a **runbook** proved by a drill, a **price** per accepted piece of work, and a **handover** that someone who didn't build the worker can run. This is the work a Forward Deployed Engineer does at the end of every engagement, and what a founder must do to sell to any company larger than their friends'.
 
 > 🧾 **Ledger Desk's ask:** Roshan Bakers, a chain with three branches in Lahore, wants Ledger Desk's worker for all three. Its owner's IT person has sent a security and AI review, its outside auditor wants evidence of how the worker is checked, its own team must run and stop the worker after go-live (duties and all), and its finance lead wants a price per accepted month-end close. Ledger Desk asks you, as its FDE, to get the worker through the review and hand it over.
@@ -128,6 +130,14 @@ The stop switch and `evals/cases/stop/`, `scripts/build-evidence-pack.ts` and `h
 
 - At least 11 cases in `evals/cases/stop/`: stop before a run starts, stop during a run before a consequential action, stop while waiting for approval, stop for one company while another keeps working, stop for one worker while the other keeps working, a switch that can't be read, a handoff already queued for a stopped worker (not acted on), a partner's A2A task arriving for a stopped worker (refused with a clear status), the 07:30 brief slot while stopped (held, no run), a bank event while stopped (held, no model span), and starting again after a stop (held wakes listed for a person, none run silently). Scored by code from the records, on both adapters, 100 percent on every run.
 - Every earlier suite on both adapters through the gate, unchanged: handing over changes no behaviour. Both workers' online evals still run, and the incident drill shows the stop rule and the stop switch working together.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play the person who takes over from me. Ask me how to stop the worker, what is still waiting when it starts again and what I should read first. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

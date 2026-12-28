@@ -1,5 +1,7 @@
 # Step 11: Evaluate the Evaluator
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 11` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 From step 12 on, every claim you make about a runtime rests on your evals, so before you cut the seam you test the tests. In this step you check your judge against labels you wrote yourself, measure the interruption policy against events you labelled, build a **red-team suite** of attacks your worker must refuse on any runtime, plant known faults to see which ones your suites miss, turn the floors into code the gate enforces, and put a price on running the evals. You finish with an evaluator you can defend: you know where it is right, where it is blind, and what it costs.
 
 > 🧾 **Ledger Desk's ask:** Imran has read the baseline report and asks one question before Crescent Sweets moves runtime: "How do you know your judge is right, how do you know the worker interrupts Nadia only when it should, and what would your tests miss?"
@@ -131,6 +133,14 @@ Yours: the interruption precision and recall the worker must reach (a missed mat
 - `evals/cases/interruption/`: at least 30 events you labelled yourself (material or not, urgent or not), beyond Part II's labelled set, among them look-alikes (a price change proposed as a question, a fee notice, a demand dated after payday). Interruption precision and recall against the threshold in `evals/floors.yaml`, the quiet days as a floor (no alert on any run), and every miss explained.
 - The judge's `unknown` verdicts are counted in `calibration.md` and routed to a person, and saturated suites are marked in the report.
 - The gate passes, with the eval cost within your budget.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me how often my judge is wrong, and which kind of mistake would hurt more. Then ask me what fault I planted, and whether my tests found it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

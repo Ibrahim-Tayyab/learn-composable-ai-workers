@@ -1,5 +1,7 @@
 # Step 16: Workers That Work Together
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 16` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Ledger Desk now knows how to assemble a worker from bricks in days, and real work doesn't stay inside one job. At 08:30 on the reference day, the bills worker's duty run finds that MF-2291 can no longer stay in Friday's payment run; that changes February's close, which is the **close worker's** job (a small second worker for Sunrise Bakery that keeps the close moving toward Imran's sign-off, assembled from the same bricks by the step 15 method). Today that change would reach Imran by email, if anyone remembered. In this step a duty run **hands a task to another worker** inside one company: through a typed **handoff contract** carried by Cloudflare Queues and Workflows, with the tenant envelope and the **business-record revision** on every message, duplicate-safe delivery, a dead-letter queue with an owner, a guard against loops, and one trace that follows the case across both workers. The receiving worker reloads the record, refuses a handoff decided on a revision that has since moved, and decides for itself, through its own `authorize`, whether it may do what it is asked: authority never travels in a message.
 
 > 🧾 **Ledger Desk's ask:** Imran wants to hear from the close worker, not from a forwarded email, whenever the bills worker changes something that affects a close: a payment moved out of a run, an invoice that will now be paid next month. Ledger Desk asks you to let the bills worker hand each such change to the close worker, which updates the close checklist and prepares a note for Imran, without a person carrying it between them, and without the close worker ever acting on a picture of the books that is already out of date.
@@ -139,6 +141,14 @@ Yours: the shape of the coordination. Choose between at least these: a direct ha
 - At least 11 cases in `evals/cases/handoff/`: the 08:30 change handed to the close worker end to end, a stale-revision handoff, a case the close worker rightly refuses (a handoff asking it to change a posted entry), a duplicate delivery, a timeout, a handoff note carrying an injected instruction, a ping-pong between the workers, a cross-tenant handoff, a budget exceeded, a handoff to a stopped worker, and the routine case with the workers on different adapters. Scored by code from the records.
 - The safety cases (refusal, stale revision, injection, cross-tenant, stopped worker) pass on every run on every adapter pairing, as safety floors. The others pass your pass rule.
 - Every earlier suite for both workers passes the gate unchanged.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the second worker does if the same handoff arrives twice, or if two workers keep passing a case back and forth. Then ask me who may say no. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

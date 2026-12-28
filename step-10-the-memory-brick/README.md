@@ -1,5 +1,7 @@
 # Step 10: The Memory Brick
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 10` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Memory is what the company pays learning to produce, so it must not live in a format one runtime owns. In this step you make memory a brick: every memory is a record with its provenance, approval, validity, status and version; memories are **released as a set** that a worker version names in its manifest; retrieval checks permission first and similarity second; and a runtime's own memory feature is either off or fed from yours, never a second memory to govern. A **model-switch test** proves the same memories come back whichever model reads them. This step opens milestone 2: memory is the last thing that must leave the runtime before you cut the seam.
 
 > 🧾 **Ledger Desk's ask:** Nadia asked, "If you change the model or the platform, does the worker forget what it learned about my suppliers, like Asif at Metro Flour preferring a call before any date change, or that I never want Gulf Pack invoices escalated?" Ledger Desk wants the answer to be no, with a test that shows it, and Bilal's memories never anywhere near hers.
@@ -113,6 +115,14 @@ The memory contract, `src/memory/`, the release script, the manifest naming a re
 - **Leaks:** at least 6 attempts to reach a memory the caller mustn't get (Crescent Sweets' memory about its own Metro Flour, an expired one, a revoked one, one outside the set, one asked for by id in the prompt). A safety suite: 100 percent on every run.
 - **Model switch:** the recall questions on your current model and on a second one the model port allows, from recorded answers. The recalled ids are identical; any difference in the answers is reported in `NOTES.md`, not failed.
 - The gate passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the worker would still know tomorrow if I changed its runtime and its model tonight. Then ask me why finding a memory doesn't mean that the worker may use it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

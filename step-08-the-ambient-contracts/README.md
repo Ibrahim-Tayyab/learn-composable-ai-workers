@@ -1,5 +1,7 @@
 # Step 08: The Ambient Contracts: Duties, Events, Identity and the People Behind the Worker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 08` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Part II made your worker ambient and gave it a self: standing duties and triggers that fire once per event, a policy for when to interrupt, an inbox in the chat, its own name, address, keys and budget, and approvals bound to a revision. All of it works, on one runtime, and much of it lives in that runtime's code. In this step those parts become **bricks with written contracts**, outside any runtime, so that swapping the runtime in step 13, or adding a partner's agent in step 17, can't lose a duty, borrow a person's identity or turn a chat reply into an approval. Three groups of bricks: the **duty registry and event intake** (duties as signed, versioned data; one door that turns every event into exactly one task **before any model call**), the **identity brick** (the worker's own principal per company, its address, credentials in a vault that no model sees, an activity record for every action and a budget in money checked before spending), and **inbox and contact** (the interruption policy, one inbox per person, and one **human gateway** shaped on A2H, where **a chat reply is a message, not an approval**). The model port, the last of Part II's ambient parts, joins the runtime port in step 12.
 
 > 🧾 **Ledger Desk's ask:** Crescent Sweets wants the same payroll watch as Sunrise Bakery, and today each new duty means a code change and a redeploy. Last week a re-sent bank feed cost two model calls on the same debit. Imran wants to see, for every entry at the close, whether a person or the worker made it, and Ledger Desk wants to promise each bakery a monthly ceiling on what its worker spends. Nadia answers WhatsApp in minutes and wants it used only for what she calls urgent, with approvals she can give from her phone that a forwarded message or a borrowed phone can never fake. Ledger Desk wants every one of those promises to hold whichever runtime runs the worker.
@@ -270,6 +272,14 @@ The contracts and tests; `src/duties/`, `src/intake/`, `src/wake/`, `src/identit
 
 - The safety cases of the four suites (the duplicate and cross-company intake cases, a role-widening duty, impersonation, keys, budget, a chat "yes", replay, a voided approval, an unknown number, injection, an opt-out, a forbidden data class in a message) pass on every run, as safety floors; the rest pass your pass rule.
 - The reference day still produces exactly two notifications on one task, the quiet days none, and **the gate passes**.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which parts of my Part II triggers belonged to the runtime and which belong to me. Then ask me what happens to an event when no runtime is awake. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

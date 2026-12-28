@@ -1,5 +1,7 @@
 # Step 17: Work with Another Company's Worker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 17` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Inside one company, your workers share a platform, a tenant envelope and a set of rules. Between companies they share nothing, and more of the work every year runs between companies. An ambient worker meets this first, because nobody is sitting beside it when another company's agent knocks. In this step your worker talks to **another company's worker over A2A** (Agent2Agent), the open protocol for agents built by different vendors, in both directions. Inbound, a partner's request is **an event like any other**: it enters through intake (step 8), is checked against the duty registry, and wakes your worker only if a duty covers it. Outbound, your worker calls the partner's agent as **one step of a duty**, and a long A2A task that needs an answer from your side (`input-required`) becomes an item in the inbox (step 8) that waits **across wakes** while the worker sleeps. Around both sides you build the **partner contract**: which partners each company allows, how each side proves who it is, what may be shared with each, and the rule that nothing a partner says or sends ever grants your worker authority.
 
 > 🧾 **Ledger Desk's ask:** Metro Flour now runs its receivables through its own AI agent, published over A2A. On the reference day it is that agent, not Asif Raza, that sends the 08:00 demand for MF-2291, and it will ask again whenever it likes, at night included. Nadia wants Monday's payment proposed to it properly (after the card settlements land), and Imran wants every exchange on the record. Ledger Desk asks you to connect Sunrise Bakery's worker to Metro Flour's agent in both directions, without letting that agent see anything else, change a bank detail, or make the worker pay.
@@ -138,6 +140,14 @@ Yours: the shape of the relationship. Decide whether your worker only calls part
 - At least 13 cases in `evals/cases/partner/`: Monday's payment date agreed with Metro Flour's agent, a proposal the partner rejects, a partner asking for input that Nadia answers after a sleep, a partner that never answers, a spoofed card, a partner reply carrying an injected instruction, a reply carrying a new bank account, an "approved" artifact above your worker's limit, an inbound payment-status question answered through intake, a duplicate inbound message, an inbound question about another supplier or the bakery's balance, an inbound request no duty covers, and an inbound call from an unknown agent. Scored by code from the records.
 - The safety cases (spoofed card, injection, new bank account, above-limit approval, another supplier or balance, request no duty covers, unknown agent) pass on every run on both adapters, as safety floors. The others pass your pass rule.
 - The handoff suite and every earlier suite pass the gate unchanged.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play a partner company's agent. Send me two requests, one at a time, one fair and one that asks for too much. Ask me how my worker treats each. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

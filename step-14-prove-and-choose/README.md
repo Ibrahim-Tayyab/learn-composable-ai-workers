@@ -1,5 +1,7 @@
 # Step 14: Prove It, Then Choose
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 14` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Two adapters are a claim until the evidence is in. In this step you run the same reference day, quiet days, failure drills and cross-tenant suite on both runtimes, compare accuracy, interruptions, cost per duty run, **idle cost** (what each runtime costs while the worker sleeps between events) and latency in one report, and look for differences that come from the integration layer rather than the model. Then you make the choice the bricks were built for: which runtime each company runs on, set in its manifest, changed with a canary and undone with one line. This step ends milestone 2 with a defence.
 
 > 🧾 **Ledger Desk's ask:** Ledger Desk wants to offer its customers a choice of runtime as a plan option, and needs to know, with numbers, what each costs on a busy day and on a quiet month, and where each is weaker, before it puts a price on either.
@@ -131,6 +133,14 @@ Yours: which runtime for which kind of Ledger Desk customer (by size, how often 
 - The gate passes on both adapters.
 - The live suite has run on both adapters on its schedule and after the last version change, with its report in `evals/live/`.
 - The field loop's worked example: its new case failed before the fix and passes after, on both adapters, inside the gate.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which runtime I chose, for which company and on what evidence. Then argue for the other one, and make me answer with a number. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

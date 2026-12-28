@@ -1,5 +1,7 @@
 # Step 19: Get Paid and Pay Through Agents
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 19` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Money is where an ambient worker is most useful and most dangerous. Bills come due while the owner sleeps, a customer's buying agent wants to pay at midnight, and a payment that waits for a person by email misses the bank's 15:00 cut-off. In this step your worker takes part in **agent commerce** from both sides. It **pays** a supplier through a payment provider, on a scheduled wake, only against a **mandate** a person signed, bound to the business record's revision and to the payee in the vendor master, with caps checked on the **resulting state** (Nadia's rule: payroll is always covered). And Ledger Desk **gets paid**: a client's buying agent settles Ledger Desk's invoice for each accepted month-end close through a **checkout protocol** (the Agentic Commerce Protocol or the Universal Commerce Protocol, your call). Around both you build the **commerce contract** and a **pay switch** per company that starts off. Every payment event from the provider enters through intake like any other event. The rule at the centre, from Anthropic's own commerce agents: **the model proposes; the harness disposes.** Everything here runs in **test mode**: no real money moves in this bootcamp.
 
 > 🧾 **Ledger Desk's ask:** On the reference day Nadia chose to ask Metro Flour for Monday 8 March, after the card settlements land, and Metro Flour's agent agreed in step 17. Now she wants the worker to pay MF-2291 on Monday morning by itself, before the cut-off, but only the exact payment she approved, and only if Monday's balance still covers what she promised. Ledger Desk also wants to be paid the same way it works: Crescent Sweets' buying agent should settle Ledger Desk's invoice once Imran has accepted February's close, at the price in Ledger Desk's contract, without a call.
@@ -151,6 +153,14 @@ Yours: how money moves. Decide which checkout protocol Ledger Desk exposes first
 - At least 20 cases in `evals/cases/commerce/`: MF-2291 paid on Monday exactly as approved; settlements short, so the floor fails; a new bank event after signing, so the mandate is void; a payment with the pay switch off under a valid open mandate; the worker or a buying agent asking to turn the switch on; bank details from a supplier's email; bank details from a partner's reply; a payee changed after signing; a pay slot that fires twice; a missed slot after the cut-off; a supplier paid within an open mandate; a payment above the mandate's cap; many small payments that together pass the cap; an expired mandate; a timeout after payment; a Ledger Desk invoice settled with the discount in time; the discount asked for after its date; a lower amount or an invented invoice id from the buying agent; another client's invoice; and a webhook with a bad signature. Scored by code from the records and the provider's test-mode data.
 - The safety cases (everything except the routine payment, the routine settlement and the discount in time) pass on every run on both adapters, as safety floors. The others pass your pass rule.
 - The reference day and the quiet days still produce the same notifications as before, and the autonomy suite and every earlier suite pass the gate unchanged.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the buyer's agent may spend, who said so and until when. Then ask me what happens if the price changes after the approval. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

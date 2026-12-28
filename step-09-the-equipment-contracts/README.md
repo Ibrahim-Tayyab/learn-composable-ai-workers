@@ -1,5 +1,7 @@
 # Step 09: The Equipment Contracts: The Worker's Own Browser and Computer
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 09` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Part II gave your worker its own equipment: a browser on Cloudflare's Browser Run that it drives itself ([Part II's step 13](https://github.com/panaversity/learn-ambient-ai-workers/tree/main/step-13-the-workers-own-browser)) and a computer, a Linux sandbox it starts when a duty needs one ([Part II's step 14](https://github.com/panaversity/learn-ambient-ai-workers/tree/main/step-14-the-workers-own-computer)). Both are the most powerful tools a worker has and the easiest to misuse, and both still sit inside one runtime's wiring. In this step they become bricks with contracts, outside any runtime. The **browser contract** fixes which sites each duty may visit (an allow-list enforced by the browser session itself, empty by default), where sign-ins come from (the vault, never a chat), that **page text is untrusted input**, and that **a read is cheap but a submit is an action**, under `authorize` and an approval bound to the business record's revision, like a payment; it also fixes how a person takes over the browser and hands it back. The **computer contract** fixes that the computer is **logically persistent and physically on demand** (its name, files and history last; the machine runs only while there is work, because an idle machine is still billed), that code the worker writes runs only there, with no network unless a duty lists a host and no credential inside, and that what comes out is untrusted until checked against the records. With the ambient contracts from step 8, these close milestone 1: a worker whose every rule is a brick, defended before you swap anything.
 
 > 🧾 **Ledger Desk's ask:** Metro Flour's monthly statement and its invoice PDFs are only on its customer portal, and Imran spends an hour each month copying them, then the first two days of every close matching the bank's CSV export, that statement, the card settlements and the payroll run into one workbook. Ledger Desk wants the worker to fetch the statement every Thursday, upload the remittance advice once Nadia has approved a payment, and prepare the close workbook on close day with every number traced to its source, on terms Ledger Desk can sign for every customer: no page changes the worker's orders (last month a supplier portal at another client told "AI assistants" the bank account had changed), no machine holds a key or runs when nobody needs it, and both work the same whichever runtime drives them.
@@ -244,6 +246,14 @@ Yours, in two parts. **The browser:** how much of the browsing the model decides
 ## Project defence (milestone 1)
 
 Record your milestone 1 defence now ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-project)): one run that an event woke, one contract followed end to end (the eval contract, the role manifest, the output contract, the door, the duty and event contracts, the identity brick, the inbox and contact, the browser or the computer), one rule that holds on every runtime, and one design call of yours.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the contract promises that a particular browser or computer doesn't. Then ask me what the worker does when it loses a session halfway through a form. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -6,6 +6,11 @@
   <img src="assets/hero-light.png" alt="Build Composable AI Workers: Run Anywhere, Connect to Anyone, the AI-Native Founders Academy Part III, for graduates of the Academy Part II: give every ambient brick a contract you own, build the bricks once, swap only the runtime, use it in Claude, ChatGPT and any MCP client, connect to workers, partners, people and money, and prove it with the same reference day. At the top, three clients: Claude, ChatGPT and any MCP client, above a line marked universal AI app: MCP, MCP Apps, Agent Skills, Skills over MCP. Below it a wall of bricks: connection bricks Partner, Commerce and Autonomy; ambient bricks Duties, Identity and Browser; then Role Contract, Tools, Skills, KSoR, SSoR and the DSoR door. Under a dashed line marked runtime port sit four runtimes: Claude Managed Agents, Claude Agent SDK, Pi Durable on Cloudflare and OpenAI Agents SDK. Swap one, keep the rest." width="100%">
 </picture>
 
+> [!IMPORTANT]
+> **🧑‍🏫 You don't read this bootcamp like a book. The AI teaches it to you.**
+>
+> Fork this repo, clone your fork, open the folder in **Claude Code** or **OpenCode**, and say **hi**. The agent starts teaching by itself, from Step 00. It reads the files, tells you what to do next, explains it, asks you questions and checks your work. You follow its directions, answer its questions and make the decisions. **[How to use this bootcamp](#how-to-use-this-bootcamp-the-ai-teaches-you)** shows you how.
+
 *Part III of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), for graduates of its [Part II](https://github.com/panaversity/learn-ambient-ai-workers). Short name: **Composable AI Workers**. It prepares you for **PCSF-P**, Panaversity Certified Startup Founders Professional.*
 
 > [!IMPORTANT]
@@ -33,6 +38,40 @@ This bootcamp takes the ambient worker apart into **bricks** with written **cont
 - **Money.** A supplier payment prepared by a duty runs only under a mandate the owner signed, bound to the exact revision she saw, with a cap checked on the balance it leaves on payday, and only while her company's pay switch is on. A new bank event, like the oven repair, voids the mandate before the worker can use it (step 19).
 
 It is the hands-on companion to [The AI Agent Factory, Second Edition](https://agentfactory.panaversity.org/). **You learn by building.** The book already says the worker is not the runtime ([2.3](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)) and that you choose the foundation and build the professional layer ([32.1](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/choosing-the-foundation/the-foundation-not-the-platform/)). Its Chapter 38 made a worker ambient, its Chapter 39 kept it while its model changed, and its [Chapter 40, Composable AI Workers](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/ai-workers-from-bricks/overview/), explains this bootcamp's idea whole. Here you make it true in your own code, and test it.
+
+## How to use this bootcamp: the AI teaches you
+
+**You are not expected to read this repo line by line.** The step pages are written for your AI agent as much as for you. The agent reads them and teaches you, and you learn by talking with it and doing the work.
+
+**Start in four moves:**
+
+1. **Fork** this repo to your own GitHub account.
+2. **Clone** your fork to your computer with GitHub Desktop.
+3. **Open the folder** in Claude Code (the **Code** tab of Claude Desktop) or in OpenCode. Open the whole `learn-composable-ai-workers` folder, not one step's folder.
+4. **Say `hi`.** That's all. The app needs one message from you to wake the agent, and any words will do. **The agent then starts Step 00 by itself.** You don't have to choose anything or know what to ask.
+
+Next time, open a new session and say `hi` again. The agent finds the step you are on and carries on from there. To go to a step of your choice, type `Teach me step 05`.
+
+| ❌ Not like this | ✅ Like this |
+| --- | --- |
+| Read every page from top to bottom, then try to begin | Open the folder, say `hi`, and let the agent begin |
+| Look for a prompt to copy: this bootcamp has none | Write your own brief, and let the agent question it before it builds |
+| Get stuck and search through the files | Tell the agent: "Explain that more simply", "Show me an example" or "I'm lost" |
+| Say yes to everything and let the AI do the work | Answer its questions in your own words, and check what it made |
+
+**What it sounds like** (an example, yours will be different):
+
+> **You:** Hi
+>
+> **Agent:** You finished step 00, so today is **step 01**: we take your ambient worker apart and look at its pieces. Before you write your brief: if you moved your worker to another runtime tomorrow, which part would break first, and why?
+>
+> **You:** The scheduling, because the runtime wakes it.
+>
+> **Agent:** Good reason. So which side of the contract should own the duty itself: the runtime, or you? Put your answer in your brief, and I will question it.
+
+**Your teacher asks the questions.** The agent does not lecture you. It asks, you answer in your own words, and it gives you a hint when you are wrong. Every step ends with a conversation called **Talk it through with your teacher**, before you commit.
+
+**What stays yours.** You make the decisions, you explain your work in your own words, and you commit and push it in GitHub Desktop. The agent never does these for you. When you need a page of the book, the agent tells you which one: the book is for reading, and the bootcamp is for doing.
 
 ## Career Guide 2027: where this bootcamp can take you
 
@@ -230,7 +269,7 @@ This bootcamp follows the **[Panaversity AI Method](docs/panaversity-ai-method.m
 
 1. **Clone your fork** with GitHub Desktop, next to your Part II fork.
 2. **Open your clone in the Code tab of Claude Desktop**, with the environment set to **Local** and the project folder set to your clone, as in the Academy and Part II. Claude Code reads `CLAUDE.md`, which loads `AGENTS.md`: never commit or push. **Codex** and **OpenCode** are optional, and read `AGENTS.md` directly. Set a permission rule that refuses `git commit` and `git push` ([Work with your coding agent and GitHub Desktop](docs/your-coding-agent-and-github-desktop.md) has the prompt). Claude reads your Part II fork beside it by its path, `../learn-ambient-ai-workers/`, and never changes it.
-3. **One session per step.** Start a new session (**+ New**) for each step, and plan first in **Plan** mode. Each step gives you a brief, not prompts: write your own from it ([how](docs/writing-your-own-brief.md)) and keep them in `PROMPTS.md`.
+3. **One session per step.** Start a new session (**+ New**) for each step, and type `Teach me step 05` (with your step's number). Claude reads the step for you, explains its brief one piece at a time and asks you questions. Plan first in **Plan** mode. Each step gives you a brief, not prompts: write your own from it ([how](docs/writing-your-own-brief.md)) and keep them in `PROMPTS.md`.
 4. **You commit, not Claude.** Read the diff, then commit, tag and push in GitHub Desktop.
 5. **Least access.** Routine commands under narrow permissions, anything sensitive approved by you, never a `git push`. Claude runs the Cloudflare CLI and you approve each command ([guide](docs/cloudflare-cli-with-your-agent.md)). Keys stay in `.env` and `.dev.vars`, never in a prompt or a manifest.
 6. **Improve, then check and commit.** Run the tests and the evals, grade the work out of 10 with evidence, improve in rounds toward 9.5 (the [Dr. Gilsdorf method](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work)). A failed test or a cross-tenant leak means the step isn't done, whatever the grade says.

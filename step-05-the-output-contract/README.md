@@ -1,5 +1,7 @@
 # Step 05: The Output Contract: One Result Shape, Every Runtime
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 05` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Every run ends with something your code acts on: an alert for Nadia, a draft reply to Metro Flour, options for a payment, or nothing at all. Today your runtime hands that back its own way, as free text, as a structured output or as the arguments of a last tool call, and the code downstream copes. In this step the result becomes a brick: one **result schema** per role, written once in Zod 4 and named in the role manifest, enforced through whatever mechanism your runtime offers, and **validated again before any code uses it**. A refusal, a cut-off answer, free text or a result that doesn't fit the schema never reaches an action; it goes to a person, with the raw output kept.
 
 > 🧾 **Ledger Desk's ask:** Last month one duty run ended with "I think paying Metro Flour on Thursday is fine" instead of options, and a script nearly read it as a decision. On another, a quiet day ended with an empty string the inbox showed as a blank alert. Ledger Desk wants every result in one checked shape, on any runtime, quiet included, and anything else sent to a person.
@@ -128,6 +130,14 @@ The schemas and tests, the registry and manifest change, `parseResult()`, the bo
 - Seeded bad outputs (recorded): none leads to an action; each ends as `needs_review`, `refused` or `failed` with its reason.
 - A `completed` result whose amount or payday balance differs from the record or the code's computation is caught before use.
 - **The gate passes.**
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one broken result at a time and ask me what my code does with it. Then ask me why a result that passes the schema can still be refused. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

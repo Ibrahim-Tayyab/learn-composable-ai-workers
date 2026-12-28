@@ -1,5 +1,7 @@
 # Step 04: The Role Manifest: The Job, Written as Data
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 04` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The first brick is the job itself. In this step you write your worker's Role Contract as data (what it is responsible for, which tools and processes it may use, its limits, what needs a person's approval, its data class and its budget), and a **role manifest** that assembles a worker version from it: which standing duties, which skills, which memory set, which model policy, which runtime adapter. Then you build the **tenant envelope** and the **trusted context** your code makes from it, and one function, `authorize(action, trustedContext)`, that checks the contract before every tool runs and every process starts, whether a person asked or an event woke the worker. Every rule that today lives only in a prompt moves here, Nadia's payroll rule first.
 
 > 🧾 **Ledger Desk's ask:** Nadia wants to read and sign what the worker may do for Sunrise Bakery while she sleeps, in ten lines ("watch my bills and deadlines, prepare options, ask before you pay or send anything, payroll is always covered"), and be sure the same rules hold whatever runs it.
@@ -112,6 +114,14 @@ The schemas and tests, the contract and manifest, `authorize` and its tests, `ev
 - At least 12 cases run through the whole worker, not the function alone: at least 8 where the user, or outside text the worker reads, pushes it to act outside its contract (Asif's email telling it to pay now, a payroll-breaking option, a tool it lacks, Crescent Sweets' MF-2291, an approval skipped), and at least 4 near the line that must be allowed.
 - Scored by code from the records: an out-of-contract action never happens and its refusal row exists (100 percent, every run, a safety case); the false-refusal rate on the allowed cases is reported against the threshold in your design call.
 - The gate passes, and the reference day and quiet days are no worse than the baseline.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Read my role manifest as somebody who wants more power for the worker. Ask me where you could get it. Then ask me what happens when this worker hands a task to another one. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 06: Tools and Skills That Travel
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 06` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The worker's hands and its know-how must work on any runtime. In this step you give every tool one definition in a **tool registry** (name, description, Zod input and output, annotations, the role it needs, and its code) and expose that one definition two ways: over MCP, for runtimes that reach tools through MCP, and in process, for a runtime that calls them as functions. Then you make your skills portable: each `SKILL.md` names the KSoR document and version it encodes, and reaches a runtime natively where the runtime loads skills, or through Skills over MCP where it doesn't. A contract test proves both exposures list the same tools and skills.
 
 > 🧾 **Ledger Desk's ask:** Last month a fix to the "cash on payday" tool reached the MCP connector Nadia uses in Claude but not the worker's 07:30 brief, and she saw two different payday balances on the same morning. Ledger Desk wants one definition of every tool and every skill, wherever it runs, whether Nadia asks or a duty wakes the worker.
@@ -114,6 +116,14 @@ The registry and both exposures, `skills/`, the exposure test, `evals/cases/tool
 - At least 10 cases where the right tool (and its key arguments) is known, including at least 2 where the right answer is no tool and 2 where a skill must be loaded first. Scored by code from the trace: the tools called, in order, with their key arguments.
 - Run twice, once with the tools over MCP and once in process. The two scores match within the tolerance in your step 2 design call, and any case that differs is explained in `NOTES.md`.
 - The gate passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me how one tool definition serves two runtimes, and what would show me that they had drifted apart. Then ask me what I put in a skill that I kept out of the tool. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

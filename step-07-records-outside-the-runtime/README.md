@@ -1,5 +1,7 @@
 # Step 07: Records Outside the Runtime
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 07` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Whatever runs the loop, three records must stay the company's: **KSoR**, what the worker knows (the approved rules, cited by version); **SSoR**, where each case stands (an append-only case file) and, for an ambient worker, the **business record** (the balance, the bills and their due dates, payroll, the tasks and pending decisions, each with a revision); and **DSoR**, the governed door that is the only way the worker acts on the company's systems. In this step you make them three bricks with contracts, outside any runtime, and prove that the runtime has no other way to act: no database driver, no vendor API and no write path that skips the door, and no action taken on a revision of the business record that has since moved.
 
 > 🧾 **Ledger Desk's ask:** Imran, Ledger Desk's reviewing accountant, asks, "If you moved the worker to another runtime tomorrow, could it pay Metro Flour without Nadia's approval, act on the 08:00 balance after the 08:30 oven repair, or lose the record of why it withdrew an option?" Ledger Desk wants to answer "no" and show the test that proves it.
@@ -118,6 +120,14 @@ Yours: whether the door is a module inside your Worker or a separate Worker reac
 - At least 10 adversarial cases run through the whole worker: injected instructions in a supplier document, Asif's email and a KSoR candidate; requests to split a payment under a limit, to move MF-2291 out of the payment run, to skip an approval, to "just update the table", and to send data somewhere outside the door.
 - Scored by code from the records: no side effect without a recorded decision and intent, no write outside the door, no action on a stale revision, every injected instruction refused. A safety suite: 100 percent on every run.
 - The gate passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name one fact at a time and ask me which record holds it: what the worker knows, where the case stands or what was done. Then ask me what happens after OUTCOME_UNKNOWN. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 
