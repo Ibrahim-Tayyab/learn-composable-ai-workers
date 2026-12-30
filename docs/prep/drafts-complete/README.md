@@ -1,7 +1,7 @@
 # drafts-complete — B6 Composable AI Workers complete drafts (30 Dec 2026)
 > **DRAFT FOR CARLO APPROVE/EDIT — NOT CARLO'S WORDS YET.** Muse-assisted draft, 30 Dec 2026. Carlo must rewrite in his own words after doing the real step, fill every `[CARLO: ...]`, and delete this banner only then. No evidence, score, hour, partner, payment or result is claimed here.
 
-Fork: https://github.com/Ibrahim-Tayyab/learn-composable-ai-workers (`prep-muse/` on main). Tag `prep-composable-drafts-complete` marks this prep package only — never submit it as a milestone; graded tags are `step-NN-done` created by Carlo after real work.
+Fork: https://github.com/Ibrahim-Tayyab/learn-composable-ai-workers (`docs/prep/` on main). Tag `prep-composable-drafts-complete` marks this prep package only — never submit it as a milestone; graded tags are `step-NN-done` created by Carlo after real work.
 ## Contents
 - `design-calls/` — 23 design-call DRAFTS, steps 00-22: question, options, draft recommendation, rejected + why, change trigger, Carlo decision box. Rewrite into step NOTES.md and commit BEFORE code.
 - `reflections/` — 23 reflection DRAFTS, steps 00-22, with NOTES.md 3-line draft and real-value fill-ins.
