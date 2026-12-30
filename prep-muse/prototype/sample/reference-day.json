@@ -1,0 +1,9 @@
+{
+  "label": "PREP SYNTHETIC - NOT GRADED EVIDENCE",
+  "tenant": "harbour-lane-bakery-synthetic",
+  "events": [
+    {"dedupe_key": "evt-0801-invoice", "kind": "supplier_invoice", "revision": 7, "amount_minor": 42000},
+    {"dedupe_key": "evt-0801-invoice", "kind": "supplier_invoice", "revision": 7, "amount_minor": 42000, "note": "duplicate must stop before model call"},
+    {"dedupe_key": "evt-quiet", "kind": "quiet_day_check", "revision": 7, "amount_minor": 0}
+  ]
+}

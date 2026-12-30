@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="#111827"/>
+<text x="450" y="42" fill="#f9fafb" font-family="sans-serif" font-size="26" text-anchor="middle">Composable AI Workers — PREP diagram (not graded)</text>
+<g font-family="sans-serif" font-size="17" text-anchor="middle">
+<rect x="60" y="80" width="180" height="54" rx="10" fill="#2563eb"/><text x="150" y="113" fill="white">Partner / A2A</text>
+<rect x="270" y="80" width="180" height="54" rx="10" fill="#7c3aed"/><text x="360" y="113" fill="white">Commerce</text>
+<rect x="480" y="80" width="180" height="54" rx="10" fill="#db2777"/><text x="570" y="113" fill="white">Autonomy</text>
+<rect x="690" y="80" width="150" height="54" rx="10" fill="#059669"/><text x="765" y="113" fill="white">Handoff</text>
+<rect x="60" y="170" width="180" height="54" rx="10" fill="#374151"/><text x="150" y="203" fill="white">Duties / Intake</text>
+<rect x="270" y="170" width="180" height="54" rx="10" fill="#374151"/><text x="360" y="203" fill="white">Identity</text>
+<rect x="480" y="170" width="180" height="54" rx="10" fill="#374151"/><text x="570" y="203" fill="white">Browser / Computer</text>
+<rect x="690" y="170" width="150" height="54" rx="10" fill="#374151"/><text x="765" y="203" fill="white">Memory</text>
+<rect x="60" y="260" width="240" height="54" rx="10" fill="#92400e"/><text x="180" y="293" fill="white">Role + Output Contracts</text>
+<rect x="330" y="260" width="240" height="54" rx="10" fill="#92400e"/><text x="450" y="293" fill="white">Tools / Skills / Records Door</text>
+<rect x="600" y="260" width="240" height="54" rx="10" fill="#92400e"/><text x="720" y="293" fill="white">Evals / Observability</text>
+<rect x="160" y="345" width="580" height="44" rx="10" fill="#f59e0b"/><text x="450" y="373" fill="#111827">Runtime Port — swap adapter, keep bricks + rules</text>
+</g></svg>
