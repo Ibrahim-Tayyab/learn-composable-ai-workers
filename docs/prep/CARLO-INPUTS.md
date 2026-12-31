@@ -1,6 +1,6 @@
-# Carlo inputs — Bootcamp 6 Composable AI Workers
+# Mohammed Ibrahim Memon inputs — Bootcamp 6 Composable AI Workers
 
-> **PREP — NOT GRADED.** Synthetic prototype and rehearsal material only. No fabricated evidence, partner, defence, score, run, or payment. Carlo's own work, decisions, second person, partner exchange, and own-voice defences are still required for graded steps.
+> **PREP — NOT GRADED.** Synthetic/rehearsal only, no fabricated evidence; Mohammed Ibrahim Memon's own work, a real second person/partner (still blank), and own-voice defences are still required.
 
 ## Blocking / first
 1. Ambient Part II status: fork URL for `learn-ambient-ai-workers`, whether `step-19-done` exists, and where the ambient worker code lives. Step 01 copies it; without it graded work cannot honestly start.
@@ -11,10 +11,10 @@
 6. Partner for step 17 A2A: who runs the partner agent (another student/company/sandbox), consent, sandbox addresses, and labelling every partner result as simulation evidence where applicable.
 7. Payments for step 19: test-mode provider account only, pay-switch owner, mandate signer, caps, sandbox recipients who agreed. No live keys, real cards, or real money.
 8. Step 21 field work: two real discovery conversations with people (AI stakeholder does not count), pilot access, outcome contract before first pilot run, priced ask decision if founders route.
-9. Defences 9 / 14 / 19: Carlo records each in his own voice, screen recording up to 5 minutes, grader-openable link in that step's `NOTES.md`. No voice clone, no verbatim script.
-10. Per step: design-call decision in Carlo's words committed before code, prompts he wrote in `PROMPTS.md`, reflection lines, hours, and approval for any consequential sandbox action.
+9. Defences 9 / 14 / 19: Mohammed Ibrahim Memon records each in his own voice, screen recording up to 5 minutes, grader-openable link in that step's `NOTES.md`. No voice clone, no verbatim script.
+10. Per step: design-call decision in Mohammed Ibrahim Memon's words committed before code, prompts he wrote in `PROMPTS.md`, reflection lines, hours, and approval for any consequential sandbox action.
 
 ## Decisions to make early (options, not made here)
-- Industry for worker #2 (step 15): reuse bricks in a genuinely different industry; pick one Carlo can get a second person + reference day for.
+- Industry for worker #2 (step 15): reuse bricks in a genuinely different industry; pick one Mohammed Ibrahim Memon can get a second person + reference day for.
 - Holdout location (step 2): outside the coding-agent repo, fetched only by CI.
-- Pass rule floors (steps 2/11): stricter than upstream floors or exactly floors — Carlo's call, never looser.
+- Pass rule floors (steps 2/11): stricter than upstream floors or exactly floors — Mohammed Ibrahim Memon's call, never looser.

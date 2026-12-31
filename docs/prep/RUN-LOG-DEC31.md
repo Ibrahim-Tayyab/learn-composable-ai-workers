@@ -1,11 +1,11 @@
 # Run log — B6 Composable AI Workers prep prototype verification
 
-> **PREP / SYNTHETIC VERIFICATION ONLY — NOT Carlo's graded run evidence.**
+> **PREP / SYNTHETIC VERIFICATION ONLY — NOT Mohammed Ibrahim Memon's graded run evidence.**
 > Re-run by Muse on 2026-12-31 (Asia/Karachi, early morning PKT) against fork main at `7702d51` to confirm the
 > preparation prototype in `docs/prep/` actually executes. All data is invented/
 > synthetic. This log claims no bootcamp step done, no score, no defence and
 > no submission readiness. Graded evidence for this bootcamp remains 0% until
-> Carlo does the real steps himself.
+> Mohammed Ibrahim Memon does the real steps himself.
 
 Result summary: 14 unit tests plus demo: same reference day on mock-runtime-a and mock-runtime-b (accepted, duplicate_stopped, accepted), payment cap/revision/stale-revision/pay-switch-off/void-on-new-bank-event rails, A2A partner message stored as event data with no grants.
 

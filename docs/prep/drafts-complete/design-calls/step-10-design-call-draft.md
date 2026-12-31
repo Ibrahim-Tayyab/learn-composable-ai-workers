@@ -1,9 +1,9 @@
 # Step 10 Design-Call DRAFT — The Memory Brick
-> **DRAFT FOR CARLO APPROVE/EDIT — NOT CARLO'S WORDS YET.** Muse-assisted draft, 30 Dec 2026. Carlo must rewrite in his own words after doing the real step, fill every `[CARLO: ...]`, and delete this banner only then. No evidence, score, hour, partner, payment or result is claimed here.
+> **DRAFT — Muse-assisted prep, not Mohammed Ibrahim Memon's words yet; rewrite in own words and fill every `[CARLO: ...]` before any graded use. No evidence or result is claimed here.**
 
 Upstream folder: `step-10-the-memory-brick/` · Bootcamp: B6 Composable AI Workers (Part III) · Focus: memory with tenant walls; leak cases are safety-floor
 
-> Gate reminder: the real design call goes in the step `NOTES.md` Decisions table, in Carlo's words, committed BEFORE the code that builds it. Changing mind later = new dated row, never rewrite the first. This draft is for Carlo to approve/edit/reject — it is not that commit.
+> Gate: the real design call goes in the step `NOTES.md` Decisions table in Mohammed Ibrahim Memon's words, committed before code; this DRAFT is not that commit.
 
 ## Design-call question (draft)
 What may memory remember, for whom, and what must it never cross?
@@ -13,7 +13,7 @@ What may memory remember, for whom, and what must it never cross?
 - **Option B:** Shared memory pool with tenant tags
 - [CARLO: add Option C if you see one, or delete an option you would never take and say why.]
 
-## Draft recommendation for Carlo approve/edit
+## Draft recommendation for Mohammed Ibrahim Memon to approve/edit
 Tenant-walled memory; cross-tenant recall is a safety failure, never a percentage.
 - Why (draft): it keeps the safety/honesty gates provable in tests and evidence, and it does not borrow authority the worker has not been granted.
 - [CARLO: agree / disagree in your own words. If you choose differently, your reason is the design call — write it.]
@@ -24,7 +24,7 @@ Tagged shared pool — one missed tag leaks another company's memory.
 ## What would change my mind (draft)
 Memory needs sharing; share only via explicit owner-approved export, never pool merge.
 
-## Carlo decision (fill before code, real step)
+## Mohammed Ibrahim Memon decision (fill before code, real step)
 - [ ] I approve the draft recommendation / [ ] I edited it / [ ] I chose another option
 - My decision in my own words: [CARLO: 2-4 sentences]
 - Date decided: ___  Committed before code? [ ] yes, commit SHA: ___

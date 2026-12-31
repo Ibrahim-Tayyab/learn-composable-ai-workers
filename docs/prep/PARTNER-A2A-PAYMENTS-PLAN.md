@@ -1,9 +1,9 @@
 # Second person, partner A2A, autonomy, payments — plan
 
-> **PREP — NOT GRADED.** Synthetic prototype and rehearsal material only. No fabricated evidence, partner, defence, score, run, or payment. Carlo's own work, decisions, second person, partner exchange, and own-voice defences are still required for graded steps.
+> **PREP — NOT GRADED.** Synthetic/rehearsal only, no fabricated evidence; Mohammed Ibrahim Memon's own work, a real second person/partner (still blank), and own-voice defences are still required.
 
 ## Step 15 second person (factory)
-- Recruit a real person; give them bricks + docs only (no Carlo shoulder-surfing fixes). They assemble worker #2 in another industry and author `ASSEMBLY.md`.
+- Recruit a real person; give them bricks + docs only (no Mohammed Ibrahim Memon shoulder-surfing fixes). They assemble worker #2 in another industry and author `ASSEMBLY.md`.
 - Record every shared-brick change, test it first, then reuse. Apply step 14 `CHOICE.md` with evidence.
 - Prep prototype can rehearse assembly order; it cannot replace the person or their record.
 
